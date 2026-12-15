@@ -1,0 +1,6 @@
+{
+ "timezone": "Asia/Taipei",
+ "push_hours": [9, 10, 11, 12, 13, 14, 15, 16],
+ "review_hour": 21,
+ "review_max": 6
+}

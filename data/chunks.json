@@ -1,0 +1,1866 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "c001",
+   "en": "cannot be overlooked",
+   "zh": "不容忽視",
+   "example": "The impact of tourism on local ecosystems cannot be overlooked.",
+   "collocations": [
+    "cannot be ignored",
+    "should not be underestimated",
+    "deserves serious attention"
+   ],
+   "note": "主詞放「事物」：X cannot be overlooked。We can't ignore X 不算錯，但正式寫作用被動更像高分寫法。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c002",
+   "en": "have a profound impact on",
+   "zh": "對…有深遠影響",
+   "example": "Social media has had a profound impact on how teenagers see themselves.",
+   "collocations": [
+    "a far-reaching impact",
+    "a lasting impact",
+    "a negative impact on"
+   ],
+   "note": "impact 後面接 on，不是 to。",
+   "tags": [
+    "W2",
+    "通用"
+   ]
+  },
+  {
+   "id": "c003",
+   "en": "play a pivotal role in",
+   "zh": "在…中扮演關鍵角色",
+   "example": "Teachers play a pivotal role in shaping students' attitudes towards learning.",
+   "collocations": [
+    "play a key/crucial/vital role in",
+    "play a part in"
+   ],
+   "note": "role in + V-ing / 名詞。",
+   "tags": [
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c004",
+   "en": "it is widely believed that",
+   "zh": "普遍認為",
+   "example": "It is widely believed that technology has made life more convenient.",
+   "collocations": [
+    "it is commonly argued that",
+    "many people hold the view that"
+   ],
+   "note": "Task 2 開頭交代對立觀點用，比 Many people think 正式。",
+   "tags": [
+    "W2",
+    "開頭"
+   ]
+  },
+  {
+   "id": "c005",
+   "en": "there is a growing concern about",
+   "zh": "人們越來越擔心…",
+   "example": "There is a growing concern about the amount of plastic in the oceans.",
+   "collocations": [
+    "growing awareness of",
+    "mounting pressure to"
+   ],
+   "note": "concern about/over，不是 concern of。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c006",
+   "en": "pose a threat to",
+   "zh": "對…構成威脅",
+   "example": "Rising sea levels pose a serious threat to coastal cities.",
+   "collocations": [
+    "pose a risk to",
+    "pose a challenge to"
+   ],
+   "note": "pose 不能換成 make（✗ make a threat to）。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c007",
+   "en": "take measures to",
+   "zh": "採取措施來…",
+   "example": "Governments should take urgent measures to reduce air pollution.",
+   "collocations": [
+    "take steps to",
+    "take action to",
+    "adopt measures"
+   ],
+   "note": "measures 用複數。",
+   "tags": [
+    "W2",
+    "政府"
+   ]
+  },
+  {
+   "id": "c008",
+   "en": "be held accountable for",
+   "zh": "要為…負責",
+   "example": "Companies should be held accountable for the waste they produce.",
+   "collocations": [
+    "take responsibility for",
+    "be responsible for"
+   ],
+   "note": "被動結構，主詞是負責的人/機構。",
+   "tags": [
+    "W2",
+    "政府"
+   ]
+  },
+  {
+   "id": "c009",
+   "en": "strike a balance between A and B",
+   "zh": "在A與B之間取得平衡",
+   "example": "Young people need to strike a balance between work and leisure.",
+   "collocations": [
+    "find a balance",
+    "achieve a balance"
+   ],
+   "note": "固定動詞是 strike / find，不是 make。",
+   "tags": [
+    "W2",
+    "S",
+    "生活"
+   ]
+  },
+  {
+   "id": "c010",
+   "en": "outweigh",
+   "zh": "（好處）大於（壞處）",
+   "example": "In my view, the benefits of online learning outweigh its drawbacks.",
+   "collocations": [
+    "far outweigh",
+    "clearly outweigh"
+   ],
+   "note": "Advantages outweigh disadvantages 題型必備；本身是及物動詞，不加 than。",
+   "tags": [
+    "W2",
+    "立場"
+   ]
+  },
+  {
+   "id": "c011",
+   "en": "on the grounds that",
+   "zh": "基於…的理由",
+   "example": "Some oppose zoos on the grounds that animals suffer in captivity.",
+   "collocations": [
+    "on the basis that",
+    "given that"
+   ],
+   "note": "後面接完整子句。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c012",
+   "en": "there is no denying that",
+   "zh": "不可否認",
+   "example": "There is no denying that smartphones have changed the way we communicate.",
+   "collocations": [
+    "it is undeniable that",
+    "admittedly"
+   ],
+   "note": "讓步句開頭，後面常接 however。",
+   "tags": [
+    "W2",
+    "讓步"
+   ]
+  },
+  {
+   "id": "c013",
+   "en": "a double-edged sword",
+   "zh": "雙面刃",
+   "example": "Social media is a double-edged sword for young people.",
+   "collocations": [
+    "has both merits and drawbacks"
+   ],
+   "note": "口說好用；寫作偶爾用一次就好，別當開頭套話。",
+   "tags": [
+    "S",
+    "W2"
+   ]
+  },
+  {
+   "id": "c014",
+   "en": "from a broader perspective",
+   "zh": "從更宏觀的角度看",
+   "example": "From a broader perspective, tourism can promote cultural understanding.",
+   "collocations": [
+    "in the long run",
+    "on a societal level"
+   ],
+   "note": "提升論述層次用。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c015",
+   "en": "in the long run",
+   "zh": "長遠來看",
+   "example": "Investing in public transport saves money in the long run.",
+   "collocations": [
+    "in the long term",
+    "over time",
+    "in the short term"
+   ],
+   "note": "run 不加 s。",
+   "tags": [
+    "W2",
+    "S",
+    "通用"
+   ]
+  },
+  {
+   "id": "c016",
+   "en": "be at the expense of",
+   "zh": "以…為代價",
+   "example": "Economic growth should not come at the expense of the environment.",
+   "collocations": [
+    "at the cost of",
+    "sacrifice A for B"
+   ],
+   "note": "常用 come at the expense of。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c017",
+   "en": "give rise to",
+   "zh": "導致、引起",
+   "example": "Rapid urbanisation has given rise to serious housing shortages.",
+   "collocations": [
+    "lead to",
+    "result in",
+    "contribute to"
+   ],
+   "note": "較正式，主詞是原因。",
+   "tags": [
+    "W2",
+    "因果"
+   ]
+  },
+  {
+   "id": "c018",
+   "en": "contribute to",
+   "zh": "促成、助長",
+   "example": "Poor diet contributes to a wide range of health problems.",
+   "collocations": [
+    "a major contributor to",
+    "contribute significantly to"
+   ],
+   "note": "to 是介系詞，後接名詞/V-ing。",
+   "tags": [
+    "W2",
+    "因果"
+   ]
+  },
+  {
+   "id": "c019",
+   "en": "be attributed to",
+   "zh": "歸因於",
+   "example": "The rise in obesity can be partly attributed to sedentary lifestyles.",
+   "collocations": [
+    "be largely attributed to",
+    "be put down to"
+   ],
+   "note": "結果 be attributed to 原因（方向別反）。",
+   "tags": [
+    "W2",
+    "因果"
+   ]
+  },
+  {
+   "id": "c020",
+   "en": "as a consequence",
+   "zh": "因此、結果",
+   "example": "Many young people cannot afford housing; as a consequence, they live with their parents longer.",
+   "collocations": [
+    "as a result",
+    "consequently",
+    "therefore"
+   ],
+   "note": "連接副詞，前面用分號或句號。",
+   "tags": [
+    "W2",
+    "連接"
+   ]
+  },
+  {
+   "id": "c021",
+   "en": "by contrast",
+   "zh": "相比之下",
+   "example": "Rural areas are quiet. By contrast, cities offer more job opportunities.",
+   "collocations": [
+    "in contrast",
+    "whereas",
+    "on the other hand"
+   ],
+   "note": "whereas 是連接詞，by contrast 是副詞片語。",
+   "tags": [
+    "W1",
+    "W2",
+    "比較"
+   ]
+  },
+  {
+   "id": "c022",
+   "en": "a significant proportion of",
+   "zh": "很大比例的",
+   "example": "A significant proportion of students now study online.",
+   "collocations": [
+    "a substantial number of",
+    "the vast majority of"
+   ],
+   "note": "proportion 接不可數或可數皆可，動詞跟 of 後名詞。",
+   "tags": [
+    "W1",
+    "數據"
+   ]
+  },
+  {
+   "id": "c023",
+   "en": "rise sharply",
+   "zh": "急劇上升",
+   "example": "The number of visitors rose sharply between 2010 and 2015.",
+   "collocations": [
+    "increase dramatically",
+    "climb steadily",
+    "peak at"
+   ],
+   "note": "過去式 rose，別寫 rised；rise 不及物（不能 rise the price）。",
+   "tags": [
+    "W1",
+    "數據"
+   ]
+  },
+  {
+   "id": "c024",
+   "en": "remain stable",
+   "zh": "保持穩定",
+   "example": "Sales remained stable at around 200 units per month.",
+   "collocations": [
+    "level off",
+    "stay constant",
+    "plateau at"
+   ],
+   "note": "level off 表示上升/下降後趨平。",
+   "tags": [
+    "W1",
+    "數據"
+   ]
+  },
+  {
+   "id": "c025",
+   "en": "account for",
+   "zh": "佔（比例）",
+   "example": "Women accounted for 40% of the workforce in 2020.",
+   "collocations": [
+    "make up",
+    "constitute"
+   ],
+   "note": "W1 圓餅圖必備。",
+   "tags": [
+    "W1",
+    "數據"
+   ]
+  },
+  {
+   "id": "c026",
+   "en": "a marked difference",
+   "zh": "明顯差異",
+   "example": "There was a marked difference between urban and rural incomes.",
+   "collocations": [
+    "a striking contrast",
+    "a noticeable gap"
+   ],
+   "note": "marked = noticeable。",
+   "tags": [
+    "W1",
+    "比較"
+   ]
+  },
+  {
+   "id": "c027",
+   "en": "in terms of",
+   "zh": "就…而言",
+   "example": "In terms of cost, public transport is far cheaper than driving.",
+   "collocations": [
+    "with regard to",
+    "when it comes to"
+   ],
+   "note": "後接名詞，不接子句。",
+   "tags": [
+    "W2",
+    "S",
+    "通用"
+   ]
+  },
+  {
+   "id": "c028",
+   "en": "when it comes to",
+   "zh": "說到…",
+   "example": "When it comes to learning languages, practice matters more than talent.",
+   "collocations": [
+    "as for",
+    "in terms of"
+   ],
+   "note": "to 是介系詞：when it comes to learning（不是 learn）。",
+   "tags": [
+    "S",
+    "W2"
+   ]
+  },
+  {
+   "id": "c029",
+   "en": "far better than",
+   "zh": "好得多（比較級加強）",
+   "example": "Living in the city is far better than I expected.",
+   "collocations": [
+    "much better",
+    "a lot better",
+    "considerably better"
+   ],
+   "note": "✗ more better！better 已經是比較級，要加強用 much/far/a lot。",
+   "tags": [
+    "S",
+    "文法"
+   ]
+  },
+  {
+   "id": "c030",
+   "en": "by far the most",
+   "zh": "迄今最…",
+   "example": "Cycling is by far the most efficient way to get around my city.",
+   "collocations": [
+    "easily the best",
+    "far and away"
+   ],
+   "note": "最高級加強用 by far，✗ the most best。",
+   "tags": [
+    "S",
+    "文法"
+   ]
+  },
+  {
+   "id": "c031",
+   "en": "the more…, the more…",
+   "zh": "越…就越…",
+   "example": "The more you practise speaking, the more confident you become.",
+   "collocations": [
+    "the sooner, the better"
+   ],
+   "note": "兩個 the 都要；比較級要放前面。",
+   "tags": [
+    "S",
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c032",
+   "en": "be inclined to",
+   "zh": "傾向於",
+   "example": "I'm inclined to agree with that view, but only to some extent.",
+   "collocations": [
+    "tend to",
+    "be likely to"
+   ],
+   "note": "口說表態柔和又精準。",
+   "tags": [
+    "S",
+    "表態"
+   ]
+  },
+  {
+   "id": "c033",
+   "en": "to some extent",
+   "zh": "在某種程度上",
+   "example": "To some extent, I agree that money brings happiness.",
+   "collocations": [
+    "to a certain degree",
+    "partly",
+    "largely"
+   ],
+   "note": "部分同意題的關鍵 hedge。",
+   "tags": [
+    "W2",
+    "S",
+    "表態"
+   ]
+  },
+  {
+   "id": "c034",
+   "en": "I'd say",
+   "zh": "我會說（自然口語開頭）",
+   "example": "I'd say my hometown has changed quite a lot in the last decade.",
+   "collocations": [
+    "I suppose",
+    "I reckon",
+    "I guess"
+   ],
+   "note": "Part 1 開頭比 In my opinion 自然。",
+   "tags": [
+    "S",
+    "Part1"
+   ]
+  },
+  {
+   "id": "c035",
+   "en": "it depends on",
+   "zh": "看情況、取決於",
+   "example": "It depends on the type of job, really.",
+   "collocations": [
+    "it varies from person to person",
+    "it's hard to generalise"
+   ],
+   "note": "Part 3 很好用，接著一定要舉兩種情況。",
+   "tags": [
+    "S",
+    "Part3"
+   ]
+  },
+  {
+   "id": "c036",
+   "en": "off the top of my head",
+   "zh": "一時想到的是",
+   "example": "Off the top of my head, I'd say the main reason is cost.",
+   "collocations": [
+    "let me think",
+    "that's an interesting question"
+   ],
+   "note": "拖時間但聽起來很自然。",
+   "tags": [
+    "S",
+    "拖延"
+   ]
+  },
+  {
+   "id": "c037",
+   "en": "to be honest",
+   "zh": "老實說",
+   "example": "To be honest, I'm not a big fan of crowded places.",
+   "collocations": [
+    "frankly",
+    "to tell you the truth"
+   ],
+   "note": "別每句都用，一題一次。",
+   "tags": [
+    "S",
+    "口語"
+   ]
+  },
+  {
+   "id": "c038",
+   "en": "I'm not really into",
+   "zh": "我不太喜歡",
+   "example": "I'm not really into horror films; they give me nightmares.",
+   "collocations": [
+    "be keen on",
+    "be a big fan of",
+    "can't stand"
+   ],
+   "note": "into 後接名詞/V-ing。",
+   "tags": [
+    "S",
+    "Part1",
+    "喜好"
+   ]
+  },
+  {
+   "id": "c039",
+   "en": "it's been ages since",
+   "zh": "已經好久沒…",
+   "example": "It's been ages since I last went camping.",
+   "collocations": [
+    "I haven't…for ages"
+   ],
+   "note": "since 後用過去式。",
+   "tags": [
+    "S",
+    "Part2"
+   ]
+  },
+  {
+   "id": "c040",
+   "en": "look back on",
+   "zh": "回顧",
+   "example": "When I look back on my school days, I realise how lucky I was.",
+   "collocations": [
+    "reflect on",
+    "recall"
+   ],
+   "note": "Part 2 過去經驗題收尾好用。",
+   "tags": [
+    "S",
+    "Part2"
+   ]
+  },
+  {
+   "id": "c041",
+   "en": "stick in my mind",
+   "zh": "讓我印象深刻",
+   "example": "What really sticks in my mind is the view from the top.",
+   "collocations": [
+    "stand out",
+    "be etched in my memory"
+   ],
+   "note": "✗ impress me deeply 很中式。",
+   "tags": [
+    "S",
+    "Part2"
+   ]
+  },
+  {
+   "id": "c042",
+   "en": "a once-in-a-lifetime experience",
+   "zh": "一生一次的經歷",
+   "example": "Seeing the northern lights was a once-in-a-lifetime experience.",
+   "collocations": [
+    "an unforgettable experience",
+    "a memorable trip"
+   ],
+   "note": "形容詞片語要連字號。",
+   "tags": [
+    "S",
+    "Part2"
+   ]
+  },
+  {
+   "id": "c043",
+   "en": "broaden one's horizons",
+   "zh": "開闊眼界",
+   "example": "Travelling abroad broadens your horizons.",
+   "collocations": [
+    "expand one's worldview",
+    "gain exposure to"
+   ],
+   "note": "horizons 用複數。",
+   "tags": [
+    "S",
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c044",
+   "en": "step out of one's comfort zone",
+   "zh": "走出舒適圈",
+   "example": "Studying abroad forced me to step out of my comfort zone.",
+   "collocations": [
+    "push oneself",
+    "take on new challenges"
+   ],
+   "note": "口說超常用，自然又不做作。",
+   "tags": [
+    "S",
+    "Part2"
+   ]
+  },
+  {
+   "id": "c045",
+   "en": "keep up with",
+   "zh": "跟上",
+   "example": "Older people sometimes struggle to keep up with new technology.",
+   "collocations": [
+    "catch up with",
+    "stay up to date with"
+   ],
+   "note": "keep up with = 維持同步；catch up with = 追上落後。",
+   "tags": [
+    "S",
+    "W2",
+    "科技"
+   ]
+  },
+  {
+   "id": "c046",
+   "en": "cut down on",
+   "zh": "減少（某消費）",
+   "example": "I've been trying to cut down on sugar lately.",
+   "collocations": [
+    "reduce",
+    "limit one's intake of"
+   ],
+   "note": "片語動詞，口說比 reduce 自然。",
+   "tags": [
+    "S",
+    "健康"
+   ]
+  },
+  {
+   "id": "c047",
+   "en": "be addicted to",
+   "zh": "對…上癮",
+   "example": "Many teenagers are addicted to their phones.",
+   "collocations": [
+    "be hooked on",
+    "spend excessive time on"
+   ],
+   "note": "to 是介系詞：addicted to playing。",
+   "tags": [
+    "S",
+    "W2",
+    "科技"
+   ]
+  },
+  {
+   "id": "c048",
+   "en": "have easy access to",
+   "zh": "容易取得",
+   "example": "Children today have easy access to information online.",
+   "collocations": [
+    "gain access to",
+    "be accessible to"
+   ],
+   "note": "✗ have access of；access to。",
+   "tags": [
+    "W2",
+    "科技"
+   ]
+  },
+  {
+   "id": "c049",
+   "en": "raise awareness of",
+   "zh": "提高對…的意識",
+   "example": "Campaigns can raise public awareness of mental health issues.",
+   "collocations": [
+    "increase awareness",
+    "draw attention to"
+   ],
+   "note": "of 或 about 都可，of 較常見於正式寫作。",
+   "tags": [
+    "W2",
+    "環境",
+    "健康"
+   ]
+  },
+  {
+   "id": "c050",
+   "en": "a sedentary lifestyle",
+   "zh": "久坐的生活方式",
+   "example": "A sedentary lifestyle increases the risk of heart disease.",
+   "collocations": [
+    "physical inactivity",
+    "lack of exercise"
+   ],
+   "note": "健康題高頻名詞片語。",
+   "tags": [
+    "W2",
+    "健康"
+   ]
+  },
+  {
+   "id": "c051",
+   "en": "be detrimental to",
+   "zh": "對…有害",
+   "example": "Excessive screen time can be detrimental to children's eyesight.",
+   "collocations": [
+    "be harmful to",
+    "have an adverse effect on"
+   ],
+   "note": "比 bad for 正式。",
+   "tags": [
+    "W2",
+    "健康"
+   ]
+  },
+  {
+   "id": "c052",
+   "en": "have an adverse effect on",
+   "zh": "有負面影響",
+   "example": "Noise pollution has an adverse effect on sleep quality.",
+   "collocations": [
+    "negative effect",
+    "harmful impact"
+   ],
+   "note": "adverse（不利的）≠ averse（厭惡的）。",
+   "tags": [
+    "W2",
+    "通用"
+   ]
+  },
+  {
+   "id": "c053",
+   "en": "be conducive to",
+   "zh": "有助於",
+   "example": "A quiet environment is conducive to effective learning.",
+   "collocations": [
+    "be beneficial to",
+    "foster",
+    "facilitate"
+   ],
+   "note": "to + 名詞/V-ing。",
+   "tags": [
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c054",
+   "en": "equip someone with",
+   "zh": "使具備（能力）",
+   "example": "Universities should equip students with practical skills.",
+   "collocations": [
+    "provide with",
+    "prepare sb for"
+   ],
+   "note": "equip A with B，別漏 with。",
+   "tags": [
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c055",
+   "en": "hands-on experience",
+   "zh": "實作經驗",
+   "example": "Internships give students valuable hands-on experience.",
+   "collocations": [
+    "practical experience",
+    "first-hand experience"
+   ],
+   "note": "連字號形容詞。",
+   "tags": [
+    "W2",
+    "S",
+    "教育",
+    "工作"
+   ]
+  },
+  {
+   "id": "c056",
+   "en": "rote learning",
+   "zh": "死背學習",
+   "example": "Rote learning does little to develop critical thinking.",
+   "collocations": [
+    "memorisation",
+    "spoon-feeding"
+   ],
+   "note": "教育題批評考試制度用。",
+   "tags": [
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c057",
+   "en": "critical thinking skills",
+   "zh": "批判性思考能力",
+   "example": "Schools should focus more on developing critical thinking skills.",
+   "collocations": [
+    "problem-solving skills",
+    "analytical skills"
+   ],
+   "note": "develop/foster/cultivate skills。",
+   "tags": [
+    "W2",
+    "教育"
+   ]
+  },
+  {
+   "id": "c058",
+   "en": "a sense of belonging",
+   "zh": "歸屬感",
+   "example": "Team sports give children a sense of belonging.",
+   "collocations": [
+    "a sense of community",
+    "a sense of identity"
+   ],
+   "note": "a sense of + 名詞，不加 the。",
+   "tags": [
+    "W2",
+    "S",
+    "社會"
+   ]
+  },
+  {
+   "id": "c059",
+   "en": "widen the gap between",
+   "zh": "擴大…之間的差距",
+   "example": "Technology may widen the gap between rich and poor.",
+   "collocations": [
+    "the gap between A and B",
+    "narrow the gap"
+   ],
+   "note": "貧富差距題必備。",
+   "tags": [
+    "W2",
+    "社會"
+   ]
+  },
+  {
+   "id": "c060",
+   "en": "be entitled to",
+   "zh": "有權利…",
+   "example": "Every citizen should be entitled to free healthcare.",
+   "collocations": [
+    "have the right to",
+    "be eligible for"
+   ],
+   "note": "to + 名詞 或 原形動詞皆可。",
+   "tags": [
+    "W2",
+    "政府"
+   ]
+  },
+  {
+   "id": "c061",
+   "en": "allocate funds to",
+   "zh": "分配資金給",
+   "example": "The government should allocate more funds to public healthcare.",
+   "collocations": [
+    "invest in",
+    "channel resources into",
+    "spend on"
+   ],
+   "note": "allocate X to Y。",
+   "tags": [
+    "W2",
+    "政府"
+   ]
+  },
+  {
+   "id": "c062",
+   "en": "impose strict regulations on",
+   "zh": "對…施加嚴格規範",
+   "example": "Authorities should impose stricter regulations on factory emissions.",
+   "collocations": [
+    "introduce legislation",
+    "crack down on"
+   ],
+   "note": "impose sth on sb。",
+   "tags": [
+    "W2",
+    "政府",
+    "環境"
+   ]
+  },
+  {
+   "id": "c063",
+   "en": "be subject to",
+   "zh": "受…約束/影響",
+   "example": "Imported goods are subject to high taxes.",
+   "collocations": [
+    "be liable to",
+    "be exposed to"
+   ],
+   "note": "subject to + 名詞。",
+   "tags": [
+    "W2",
+    "政府"
+   ]
+  },
+  {
+   "id": "c064",
+   "en": "it is the responsibility of X to",
+   "zh": "…是X的責任",
+   "example": "It is the responsibility of parents to teach children basic manners.",
+   "collocations": [
+    "it is up to sb to",
+    "lie with sb"
+   ],
+   "note": "誰的責任題開頭句型。",
+   "tags": [
+    "W2",
+    "立場"
+   ]
+  },
+  {
+   "id": "c065",
+   "en": "reduce one's carbon footprint",
+   "zh": "減少碳足跡",
+   "example": "Cycling to work is a simple way to reduce your carbon footprint.",
+   "collocations": [
+    "cut emissions",
+    "go green"
+   ],
+   "note": "footprint 單數。",
+   "tags": [
+    "W2",
+    "S",
+    "環境"
+   ]
+  },
+  {
+   "id": "c066",
+   "en": "renewable energy sources",
+   "zh": "再生能源",
+   "example": "Governments should invest more in renewable energy sources.",
+   "collocations": [
+    "fossil fuels",
+    "clean energy"
+   ],
+   "note": "energy 不可數，sources 可數。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c067",
+   "en": "be on the verge of extinction",
+   "zh": "瀕臨絕種",
+   "example": "Many species are on the verge of extinction due to habitat loss.",
+   "collocations": [
+    "be endangered",
+    "be under threat"
+   ],
+   "note": "on the brink of 也行。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c068",
+   "en": "a throwaway culture",
+   "zh": "用完即丟的文化",
+   "example": "Our throwaway culture produces enormous amounts of waste.",
+   "collocations": [
+    "consumerism",
+    "single-use plastics"
+   ],
+   "note": "消費主義題好用。",
+   "tags": [
+    "W2",
+    "環境"
+   ]
+  },
+  {
+   "id": "c069",
+   "en": "urban sprawl",
+   "zh": "都市擴張",
+   "example": "Urban sprawl has destroyed large areas of farmland.",
+   "collocations": [
+    "urbanisation",
+    "overcrowding"
+   ],
+   "note": "不可數名詞。",
+   "tags": [
+    "W2",
+    "城市"
+   ]
+  },
+  {
+   "id": "c070",
+   "en": "traffic congestion",
+   "zh": "交通堵塞",
+   "example": "Traffic congestion is a daily problem in most major cities.",
+   "collocations": [
+    "heavy traffic",
+    "gridlock",
+    "rush hour"
+   ],
+   "note": "✗ traffic jam 寫作略口語，congestion 較正式。",
+   "tags": [
+    "W2",
+    "S",
+    "城市"
+   ]
+  },
+  {
+   "id": "c071",
+   "en": "a high standard of living",
+   "zh": "高生活水準",
+   "example": "Despite the high cost, cities offer a high standard of living.",
+   "collocations": [
+    "quality of life",
+    "living conditions"
+   ],
+   "note": "standard of living（單數）。",
+   "tags": [
+    "W2",
+    "城市"
+   ]
+  },
+  {
+   "id": "c072",
+   "en": "job security",
+   "zh": "工作保障",
+   "example": "Many young people value job security over a high salary.",
+   "collocations": [
+    "job satisfaction",
+    "career prospects"
+   ],
+   "note": "value A over B 很好用。",
+   "tags": [
+    "W2",
+    "S",
+    "工作"
+   ]
+  },
+  {
+   "id": "c073",
+   "en": "work-life balance",
+   "zh": "工作與生活平衡",
+   "example": "Remote work can improve work-life balance.",
+   "collocations": [
+    "burnout",
+    "flexible working hours"
+   ],
+   "note": "名詞片語，前面通常加 a good / healthy。",
+   "tags": [
+    "W2",
+    "S",
+    "工作"
+   ]
+  },
+  {
+   "id": "c074",
+   "en": "climb the career ladder",
+   "zh": "職涯晉升",
+   "example": "Some people sacrifice their health to climb the career ladder.",
+   "collocations": [
+    "get promoted",
+    "career advancement"
+   ],
+   "note": "口說寫作都可。",
+   "tags": [
+    "S",
+    "W2",
+    "工作"
+   ]
+  },
+  {
+   "id": "c075",
+   "en": "be motivated by",
+   "zh": "受…激勵",
+   "example": "Some employees are motivated more by recognition than by money.",
+   "collocations": [
+    "be driven by",
+    "incentive"
+   ],
+   "note": "by + 名詞。",
+   "tags": [
+    "W2",
+    "工作"
+   ]
+  },
+  {
+   "id": "c076",
+   "en": "make ends meet",
+   "zh": "勉強維持生計",
+   "example": "With rising rents, many families struggle to make ends meet.",
+   "collocations": [
+    "live on a tight budget",
+    "get by"
+   ],
+   "note": "struggle to make ends meet 是固定組合。",
+   "tags": [
+    "S",
+    "W2",
+    "社會"
+   ]
+  },
+  {
+   "id": "c077",
+   "en": "the cost of living",
+   "zh": "生活成本",
+   "example": "The cost of living in Taipei has risen considerably.",
+   "collocations": [
+    "living expenses",
+    "affordable"
+   ],
+   "note": "the cost of living（不是 living cost 為主）。",
+   "tags": [
+    "S",
+    "W2",
+    "社會"
+   ]
+  },
+  {
+   "id": "c078",
+   "en": "be bombarded with",
+   "zh": "被…轟炸",
+   "example": "We are constantly bombarded with advertisements online.",
+   "collocations": [
+    "be exposed to",
+    "be flooded with"
+   ],
+   "note": "廣告/資訊題好用。",
+   "tags": [
+    "W2",
+    "科技",
+    "媒體"
+   ]
+  },
+  {
+   "id": "c079",
+   "en": "be easily influenced by",
+   "zh": "容易受…影響",
+   "example": "Children are easily influenced by what they see on screen.",
+   "collocations": [
+    "be susceptible to",
+    "be swayed by"
+   ],
+   "note": "受影響用被動。",
+   "tags": [
+    "W2",
+    "媒體"
+   ]
+  },
+  {
+   "id": "c080",
+   "en": "spread misinformation",
+   "zh": "散播錯誤資訊",
+   "example": "Social media platforms can spread misinformation rapidly.",
+   "collocations": [
+    "fake news",
+    "disinformation",
+    "go viral"
+   ],
+   "note": "misinformation 不可數。",
+   "tags": [
+    "W2",
+    "媒體",
+    "科技"
+   ]
+  },
+  {
+   "id": "c081",
+   "en": "invade one's privacy",
+   "zh": "侵犯隱私",
+   "example": "Some apps invade users' privacy by collecting personal data.",
+   "collocations": [
+    "privacy concerns",
+    "data protection"
+   ],
+   "note": "invade 是及物動詞，不加 on。",
+   "tags": [
+    "W2",
+    "科技"
+   ]
+  },
+  {
+   "id": "c082",
+   "en": "replace human workers",
+   "zh": "取代人力",
+   "example": "Automation will replace human workers in many industries.",
+   "collocations": [
+    "be made redundant",
+    "job displacement"
+   ],
+   "note": "AI 題核心片語。",
+   "tags": [
+    "W2",
+    "科技",
+    "工作"
+   ]
+  },
+  {
+   "id": "c083",
+   "en": "be heavily reliant on",
+   "zh": "嚴重依賴",
+   "example": "Modern society is heavily reliant on the internet.",
+   "collocations": [
+    "depend heavily on",
+    "over-reliance on"
+   ],
+   "note": "reliant on，不是 reliant to。",
+   "tags": [
+    "W2",
+    "科技"
+   ]
+  },
+  {
+   "id": "c084",
+   "en": "preserve cultural heritage",
+   "zh": "保存文化遺產",
+   "example": "Governments should spend money to preserve cultural heritage.",
+   "collocations": [
+    "traditional customs",
+    "historical buildings"
+   ],
+   "note": "heritage 不可數。",
+   "tags": [
+    "W2",
+    "文化"
+   ]
+  },
+  {
+   "id": "c085",
+   "en": "cultural diversity",
+   "zh": "文化多樣性",
+   "example": "International travel promotes cultural diversity and tolerance.",
+   "collocations": [
+    "multicultural society",
+    "cultural exchange"
+   ],
+   "note": "promote/embrace diversity。",
+   "tags": [
+    "W2",
+    "文化"
+   ]
+  },
+  {
+   "id": "c086",
+   "en": "lose one's cultural identity",
+   "zh": "失去文化認同",
+   "example": "Globalisation may cause some countries to lose their cultural identity.",
+   "collocations": [
+    "cultural homogenisation",
+    "Westernisation"
+   ],
+   "note": "全球化題必備。",
+   "tags": [
+    "W2",
+    "文化"
+   ]
+  },
+  {
+   "id": "c087",
+   "en": "generate revenue",
+   "zh": "創造收入",
+   "example": "Tourism generates considerable revenue for local economies.",
+   "collocations": [
+    "boost the economy",
+    "create jobs"
+   ],
+   "note": "generate 比 make money 正式。",
+   "tags": [
+    "W2",
+    "經濟"
+   ]
+  },
+  {
+   "id": "c088",
+   "en": "a key driver of",
+   "zh": "…的主要推動力",
+   "example": "Innovation is a key driver of economic growth.",
+   "collocations": [
+    "the main force behind",
+    "fuel growth"
+   ],
+   "note": "driver of + 名詞。",
+   "tags": [
+    "W2",
+    "經濟"
+   ]
+  },
+  {
+   "id": "c089",
+   "en": "it goes without saying that",
+   "zh": "不用說",
+   "example": "It goes without saying that health is more important than wealth.",
+   "collocations": [
+    "needless to say",
+    "obviously"
+   ],
+   "note": "口說自然；寫作別放開頭第一句。",
+   "tags": [
+    "S",
+    "口語"
+   ]
+  },
+  {
+   "id": "c090",
+   "en": "there is a tendency to",
+   "zh": "有…的傾向",
+   "example": "There is a tendency to blame young people for social problems.",
+   "collocations": [
+    "people tend to",
+    "it is common to"
+   ],
+   "note": "to + 原形動詞。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c091",
+   "en": "this is particularly true of",
+   "zh": "這在…尤其如此",
+   "example": "This is particularly true of developing countries.",
+   "collocations": [
+    "especially in the case of"
+   ],
+   "note": "true of（不是 true for 為主）；接舉例前很好用。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c092",
+   "en": "a case in point is",
+   "zh": "一個典型例子是",
+   "example": "A case in point is Singapore, where public housing is widely available.",
+   "collocations": [
+    "for instance",
+    "a prime example of this is"
+   ],
+   "note": "舉例句型，比 For example 高一階。",
+   "tags": [
+    "W2",
+    "舉例"
+   ]
+  },
+  {
+   "id": "c093",
+   "en": "take…for example",
+   "zh": "以…為例",
+   "example": "Take Japan, for example. Its population is ageing rapidly.",
+   "collocations": [
+    "consider the case of",
+    "to illustrate"
+   ],
+   "note": "祈使句開頭，口說也好用。",
+   "tags": [
+    "S",
+    "W2",
+    "舉例"
+   ]
+  },
+  {
+   "id": "c094",
+   "en": "not to mention",
+   "zh": "更不用說",
+   "example": "Driving is expensive, not to mention the pollution it causes.",
+   "collocations": [
+    "let alone",
+    "on top of that"
+   ],
+   "note": "後接名詞/V-ing。",
+   "tags": [
+    "S",
+    "W2",
+    "補充"
+   ]
+  },
+  {
+   "id": "c095",
+   "en": "on top of that",
+   "zh": "除此之外",
+   "example": "The flat is small. On top of that, it's really noisy.",
+   "collocations": [
+    "what's more",
+    "besides",
+    "moreover"
+   ],
+   "note": "口說加分連接詞，比 and also 好。",
+   "tags": [
+    "S",
+    "連接"
+   ]
+  },
+  {
+   "id": "c096",
+   "en": "admittedly",
+   "zh": "誠然、必須承認",
+   "example": "Admittedly, online courses are cheaper, but they lack interaction.",
+   "collocations": [
+    "granted",
+    "it is true that"
+   ],
+   "note": "讓步→反駁結構。",
+   "tags": [
+    "W2",
+    "S",
+    "讓步"
+   ]
+  },
+  {
+   "id": "c097",
+   "en": "that being said",
+   "zh": "話雖如此",
+   "example": "That being said, there are some drawbacks to consider.",
+   "collocations": [
+    "having said that",
+    "even so",
+    "nevertheless"
+   ],
+   "note": "轉折，口說寫作皆可。",
+   "tags": [
+    "S",
+    "W2",
+    "連接"
+   ]
+  },
+  {
+   "id": "c098",
+   "en": "this is not to say that",
+   "zh": "這不是說…",
+   "example": "This is not to say that exams are useless.",
+   "collocations": [
+    "that does not mean",
+    "it does not follow that"
+   ],
+   "note": "避免過度概括，高分立場細緻度。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c099",
+   "en": "it is debatable whether",
+   "zh": "…是否…值得商榷",
+   "example": "It is debatable whether banning cars would solve the problem.",
+   "collocations": [
+    "it remains to be seen whether",
+    "it is questionable whether"
+   ],
+   "note": "whether 後接子句。",
+   "tags": [
+    "W2",
+    "論證"
+   ]
+  },
+  {
+   "id": "c100",
+   "en": "lead to a situation where",
+   "zh": "導致一種…的局面",
+   "example": "This could lead to a situation where only the rich can afford education.",
+   "collocations": [
+    "result in a scenario in which"
+   ],
+   "note": "where 接完整子句。",
+   "tags": [
+    "W2",
+    "因果"
+   ]
+  },
+  {
+   "id": "c101",
+   "en": "if this trend continues",
+   "zh": "如果這趨勢持續",
+   "example": "If this trend continues, cities will become even more overcrowded.",
+   "collocations": [
+    "unless action is taken",
+    "left unchecked"
+   ],
+   "note": "預測後果用。",
+   "tags": [
+    "W2",
+    "結論"
+   ]
+  },
+  {
+   "id": "c102",
+   "en": "in light of",
+   "zh": "鑒於、考慮到",
+   "example": "In light of these problems, stricter laws are needed.",
+   "collocations": [
+    "given",
+    "considering",
+    "in view of"
+   ],
+   "note": "後接名詞。",
+   "tags": [
+    "W2",
+    "結論"
+   ]
+  },
+  {
+   "id": "c103",
+   "en": "all things considered",
+   "zh": "綜合考量",
+   "example": "All things considered, I believe the advantages are greater.",
+   "collocations": [
+    "on balance",
+    "taking everything into account"
+   ],
+   "note": "結論段開頭。",
+   "tags": [
+    "W2",
+    "結論"
+   ]
+  },
+  {
+   "id": "c104",
+   "en": "on balance",
+   "zh": "總的來說",
+   "example": "On balance, I believe working from home is beneficial.",
+   "collocations": [
+    "overall",
+    "all in all"
+   ],
+   "note": "結論段，比 In conclusion 有變化。",
+   "tags": [
+    "W2",
+    "結論"
+   ]
+  },
+  {
+   "id": "c105",
+   "en": "I couldn't agree more",
+   "zh": "我完全同意",
+   "example": "I couldn't agree more that exercise is essential.",
+   "collocations": [
+    "I totally agree",
+    "absolutely"
+   ],
+   "note": "否定形式表肯定，口說加分。",
+   "tags": [
+    "S",
+    "表態"
+   ]
+  },
+  {
+   "id": "c106",
+   "en": "I see where you're coming from, but",
+   "zh": "我理解你的觀點，但…",
+   "example": "I see where they're coming from, but I think the issue is more complex.",
+   "collocations": [
+    "I take the point, but"
+   ],
+   "note": "Part 3 反駁時有禮貌又自然。",
+   "tags": [
+    "S",
+    "Part3"
+   ]
+  },
+  {
+   "id": "c107",
+   "en": "that's a tough question",
+   "zh": "這問題不好答",
+   "example": "That's a tough question, but I'd probably say family.",
+   "collocations": [
+    "I've never really thought about that"
+   ],
+   "note": "Part 3 爭取思考時間。",
+   "tags": [
+    "S",
+    "Part3"
+   ]
+  },
+  {
+   "id": "c108",
+   "en": "what I mean is",
+   "zh": "我的意思是",
+   "example": "What I mean is, people should have the choice.",
+   "collocations": [
+    "in other words",
+    "to put it another way"
+   ],
+   "note": "自我修正策略，考官看重流暢度不是零錯。",
+   "tags": [
+    "S",
+    "修補"
+   ]
+  },
+  {
+   "id": "c109",
+   "en": "the thing is",
+   "zh": "問題是、重點是",
+   "example": "The thing is, most people don't have time to cook.",
+   "collocations": [
+    "the point is",
+    "the problem is"
+   ],
+   "note": "口說高頻自然開頭。",
+   "tags": [
+    "S",
+    "口語"
+   ]
+  },
+  {
+   "id": "c110",
+   "en": "nowadays more and more people",
+   "zh": "如今越來越多人",
+   "example": "More and more people are choosing to live alone nowadays.",
+   "collocations": [
+    "an increasing number of people",
+    "a growing number of"
+   ],
+   "note": "an increasing number of + 複數名詞 + 複數動詞。",
+   "tags": [
+    "W2",
+    "S",
+    "趨勢"
+   ]
+  },
+  {
+   "id": "c111",
+   "en": "an increasing number of",
+   "zh": "越來越多的",
+   "example": "An increasing number of students are studying abroad.",
+   "collocations": [
+    "a growing number of",
+    "more and more"
+   ],
+   "note": "動詞跟名詞複數（are），✗ is。",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c112",
+   "en": "compared with",
+   "zh": "與…相比",
+   "example": "Compared with ten years ago, people read fewer books.",
+   "collocations": [
+    "in comparison with",
+    "relative to"
+   ],
+   "note": "分詞片語，主詞要一致。",
+   "tags": [
+    "W1",
+    "W2",
+    "比較"
+   ]
+  },
+  {
+   "id": "c113",
+   "en": "as opposed to",
+   "zh": "而不是、相對於",
+   "example": "I prefer reading paper books as opposed to e-books.",
+   "collocations": [
+    "rather than",
+    "instead of"
+   ],
+   "note": "口說比 not 自然。",
+   "tags": [
+    "S",
+    "比較"
+   ]
+  },
+  {
+   "id": "c114",
+   "en": "neither…nor",
+   "zh": "既不…也不",
+   "example": "Neither the government nor individuals can solve this alone.",
+   "collocations": [
+    "not only…but also",
+    "both…and"
+   ],
+   "note": "動詞跟靠近的主詞一致。",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c115",
+   "en": "not only…but also",
+   "zh": "不僅…而且",
+   "example": "Exercise not only improves health but also reduces stress.",
+   "collocations": [
+    "as well as",
+    "in addition to"
+   ],
+   "note": "放句首要倒裝：Not only does exercise improve…",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c116",
+   "en": "only by…can",
+   "zh": "只有透過…才能",
+   "example": "Only by working together can we tackle climate change.",
+   "collocations": [
+    "it is only through…that"
+   ],
+   "note": "倒裝句實戰版，一篇用一次就好。",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c117",
+   "en": "were it not for",
+   "zh": "要不是…",
+   "example": "Were it not for public funding, many museums would close.",
+   "collocations": [
+    "if it were not for",
+    "without"
+   ],
+   "note": "假設語氣倒裝，高分但別硬塞。",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c118",
+   "en": "what matters most is",
+   "zh": "最重要的是",
+   "example": "What matters most is how we use technology, not the technology itself.",
+   "collocations": [
+    "the key point is",
+    "the most important thing is"
+   ],
+   "note": "名詞子句當主詞。",
+   "tags": [
+    "W2",
+    "S",
+    "文法"
+   ]
+  },
+  {
+   "id": "c119",
+   "en": "having + p.p.",
+   "zh": "分詞構句：在完成…之後",
+   "example": "Having lived abroad for a year, I became more independent.",
+   "collocations": [
+    "after living",
+    "since I had lived"
+   ],
+   "note": "主詞必須一致！✗ Having lived abroad, my English improved。",
+   "tags": [
+    "W2",
+    "S",
+    "文法"
+   ]
+  },
+  {
+   "id": "c120",
+   "en": "which means that",
+   "zh": "這意味著",
+   "example": "Rents are rising fast, which means that young people can't save money.",
+   "collocations": [
+    "this means",
+    "as a result"
+   ],
+   "note": "非限定關係子句接整句，口說超好用。",
+   "tags": [
+    "S",
+    "W2",
+    "文法"
+   ]
+  },
+  {
+   "id": "c121",
+   "en": "it is essential that sb (should) do",
+   "zh": "…是必要的",
+   "example": "It is essential that children learn to swim.",
+   "collocations": [
+    "it is vital that",
+    "it is crucial that"
+   ],
+   "note": "that 子句用原形動詞（learn，不是 learns）。",
+   "tags": [
+    "W2",
+    "文法"
+   ]
+  }
+ ]
+}
